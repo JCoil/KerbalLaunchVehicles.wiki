@@ -1,6 +1,5 @@
 # Kerbal Launch Vehicles
 
-## Contents
+### Contents
 
-1. Development Log
-2. Guide
+* [Development Log](https://github.com/JackCoiley/KerbalLaunchVehicles/wiki/Development-Log)
