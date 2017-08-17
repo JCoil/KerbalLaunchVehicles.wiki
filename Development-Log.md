@@ -3,7 +3,7 @@
 * Redesigned suggested vehicle info panel to accommodate target destination
 * Moved suggested vehicle launch configs into info panel to tidy window
 
-### 1.0.1
+### 1.0.1 - Current Release
 * Released for KSP versions 1.1, 1.2 and 1.3 
 * Created destination configs for Stock and RSS
 
