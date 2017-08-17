@@ -5,6 +5,7 @@
 
 ### 1.0.1
 * Released for KSP versions 1.1, 1.2 and 1.3 
+* Created destination configs for Stock and RSS
 
 ### 0.1.9
 
