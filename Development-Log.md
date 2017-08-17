@@ -19,7 +19,7 @@
 ### Older KSP versions
 
 * Recompiled for KSP 1.2
-* Created KSP 1.1 version - requires KSPUtil.dll, configNode is slightly different, no coupling category
+* Created KSP 1.1 version - requires KSPUtil.dll, configNode is slightly different, no coupling category available so the check is ignored
 
 ### 0.1.7
 
