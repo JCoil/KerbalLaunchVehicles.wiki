@@ -1,10 +1,14 @@
+### 1.1.0
+* Added target destination selector
+* Redesigned suggested vehicle info panel to accommodate target destination
+
 ### 1.0.1
 * Released for KSP versions 1.1, 1.2 and 1.3 
 
 ### 0.1.9
 
 * Added families tab to Editor window to allow easy editing during construction
-* Enabled drag-and-drop of vessel sections to create new lunch vehicle
+* Enabled drag-and-drop of vessel sections to create new launch vehicle
 
 ### 0.1.8
 
