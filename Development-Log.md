@@ -1,6 +1,7 @@
 ### 1.1.0
 * Added target destination selector
 * Redesigned suggested vehicle info panel to accommodate target destination
+* Moved suggested vehicle launch configs into info panel to tidy window
 
 ### 1.0.1
 * Released for KSP versions 1.1, 1.2 and 1.3 
