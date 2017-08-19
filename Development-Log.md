@@ -1,3 +1,6 @@
+### 1.1.1
+* Bug fixes - fixed nullref on ignore mass with target destination selected
+
 ### 1.1.0
 * Added target destination selector
 * Redesigned suggested vehicle info panel to accommodate target destination
