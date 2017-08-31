@@ -1,3 +1,6 @@
+### 1.1.2
+* Reorganised editor suggestions tab - vehicles now grouped by family and filtered correctly by payload mass and target destination
+
 ### 1.1.1
 * Bug fixes - fixed nullref on ignore mass with target destination selected
 
