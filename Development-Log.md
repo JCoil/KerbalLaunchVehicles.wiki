@@ -1,4 +1,4 @@
-### 1.1.2
+### 1.1.2 - Current Release
 * Reorganised editor suggestions tab - vehicles now grouped by family and filtered correctly by payload mass and target destination
 
 ### 1.1.1
@@ -9,7 +9,7 @@
 * Redesigned suggested vehicle info panel to accommodate target destination
 * Moved suggested vehicle launch configs into info panel to tidy window
 
-### 1.0.1 - Current Release
+### 1.0.1
 * Released for KSP versions 1.1, 1.2 and 1.3 
 * Created destination configs for Stock and RSS
 
