@@ -22,7 +22,7 @@
 
 * Fixed new window call during OnGUI for comboboxes, now expanded during Update
 
-### Older KSP versions
+### Build for Older KSP versions
 
 * Recompiled for KSP 1.2
 * Created KSP 1.1 version - requires KSPUtil.dll, configNode is slightly different, no coupling category available so the check is ignored
