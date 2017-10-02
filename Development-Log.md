@@ -1,3 +1,6 @@
+### 1.1.3 - Current Release
+* Added Launch Vehicle cost
+
 ### 1.1.2 - Current Release
 * Reorganised editor suggestions tab - vehicles now grouped by family and filtered correctly by payload mass and target destination
 
